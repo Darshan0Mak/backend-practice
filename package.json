@@ -1,0 +1,16 @@
+{
+  "name": "backend-practice",
+  "version": "1.0.0",
+  "description": "A backend practice",
+  "keywords": [
+    "Backend",
+    "Practice"
+  ],
+  "license": "ISC",
+  "author": "Darshan Makwana",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
